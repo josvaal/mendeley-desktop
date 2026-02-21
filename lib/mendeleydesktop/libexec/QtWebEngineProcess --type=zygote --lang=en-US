@@ -1,0 +1,4 @@
+#!/bin/bash
+
+# This is a work around for QTBUG-66346 (affecting Qt 5.10 only)
+./QtWebEngineProcess --type=zygote --lang=en-US 
